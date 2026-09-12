@@ -35,12 +35,6 @@ export default defineAppConfig({
 			caret: '_',
 		},
 
-		/** 精选文章 Slide */
-		slide: {
-			/** 适合封面图无字时启用 */
-			showTitle: true,
-		},
-
 		stats: {
 			/** 归档页面每年标题对应的年龄 */
 			birthYear: 2007,
@@ -91,7 +85,7 @@ export default defineAppConfig({
 
 	/** 左侧栏顶部 Logo */
 	header: {
-		logo: '/images/tomori.jpg',
+		logo: '/images/Yanami.jpg',
 		/** 展示标题文本，否则展示纯 Logo */
 		showTitle: true,
 		subtitle: blogConfig.subtitle,

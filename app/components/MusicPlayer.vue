@@ -225,7 +225,7 @@ onBeforeUnmount(() => {
 <ClientOnly>
 	<section class="music-card" aria-label="音乐播放器">
 		<div class="music-card-main">
-			<img class="music-cover" :src="playback.cover || '/images/tomori.jpg'" :alt="playback.title || '音乐封面'">
+			<img class="music-cover" :src="playback.cover || '/images/Yanami.jpg'" :alt="playback.title || '音乐封面'">
 			<div class="music-meta">
 				<strong>{{ playback.title || '等待播放' }}</strong>
 				<span>{{ playback.author || '本地音乐' }}</span>

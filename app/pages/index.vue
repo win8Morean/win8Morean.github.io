@@ -28,7 +28,7 @@ const libraryCovers = [
 	'/images/study.jpg',
 	'/images/photos.jpg',
 	'/images/uky.jpg',
-	'/images/tomori.jpg',
+	'/images/Yanami.jpg',
 	'/images/tooki.jpg',
 ]
 

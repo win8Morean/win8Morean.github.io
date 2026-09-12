@@ -29,7 +29,7 @@ useSeoMeta({
 			<p>写文章、刷题或者发呆的时候，放一首喜欢的歌。</p>
 		</div>
 		<div class="music-disc" aria-hidden="true">
-			<img src="/images/tomori.jpg" alt="">
+			<img src="/images/Yanami.jpg" alt="">
 		</div>
 	</header>
 
@@ -48,7 +48,7 @@ useSeoMeta({
 			</div>
 
 			<div class="song-info">
-				<img :src="playback.cover || '/images/tomori.jpg'" :alt="playback.title || '音乐封面'">
+				<img :src="playback.cover || '/images/Yanami.jpg'" :alt="playback.title || '音乐封面'">
 				<div>
 					<strong>{{ playback.author || '本地音乐' }}</strong>
 					<p>{{ playback.ready ? '使用站内音频文件播放。' : '正在加载播放器...' }}</p>

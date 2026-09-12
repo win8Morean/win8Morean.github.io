@@ -58,9 +58,6 @@ catalogs:
     '@nuxt/icon': ^2.2.3
     '@nuxt/image': ^2.0.0
     '@nuxtjs/color-mode': ^4.0.1
-    embla-carousel-autoplay: ^8.6.0
-    embla-carousel-vue: ^8.6.0
-    embla-carousel-wheel-gestures: ^8.1.0
     vue-tippy: ^6.7.1
   util:
     '@clack/prompts': ^1.6.0
@@ -71,7 +68,6 @@ catalogs:
     es-toolkit: ^1.48.1
     fast-xml-builder: ^1.2.0
     minisearch: ^7.2.0
-    oxc-minify: ^0.137.0
     p-limit: ^7.3.0
     parse-domain: ^8.3.1
     rimraf: ^6.1.3

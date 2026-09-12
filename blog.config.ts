@@ -7,7 +7,7 @@ const basicConfig = {
 	description: '记录 Web 安全、CTF、学习笔记和日常折腾。',
 	author: {
 		name: 'w1n8',
-		avatar: '/images/tomori.jpg',
+		avatar: '/images/Yanami.jpg',
 		email: 'zyx20070827@163.com',
 		homepage: 'https://w1n8.cc/',
 	},
@@ -16,7 +16,7 @@ const basicConfig = {
 		name: '署名-非商业性使用-相同方式共享 4.0 国际',
 		url: 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans',
 	},
-	favicon: '/images/tomori.jpg',
+	favicon: '/images/Yanami.jpg',
 	language: 'zh-CN',
 	timeEstablished: '2026-05-12',
 	timeZone: 'Asia/Shanghai',
