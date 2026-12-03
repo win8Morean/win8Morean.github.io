@@ -41,7 +41,6 @@ const debouncedSelection = refDebounced(text)
 			</menu>
 		</template>
 	</nav>
-	<MusicPlayer />
 
 	<footer class="sidebar-footer">
 		<BlogThemeToggle />

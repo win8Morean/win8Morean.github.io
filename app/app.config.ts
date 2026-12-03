@@ -109,7 +109,6 @@ export default defineAppConfig({
 				{ icon: 'tabler:archive', text: '归档', url: '/archive' },
 				{ icon: 'tabler:layout-dashboard', text: '项目', url: '/projects' },
 				{ icon: 'tabler:message-circle', text: '杂谈', url: '/chatter' },
-				{ icon: 'tabler:music', text: '音乐', url: '/music' },
 				{ icon: 'tabler:link', text: '友链', url: '/link' },
 				{ icon: 'tabler:user', text: '关于', url: '/about' },
 			],
